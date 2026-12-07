@@ -21,12 +21,12 @@ Now the package is available to use in your project!
 Via AssetStore
 --------------
 
-First go to the `store page <https://assetstore.unity.com/packages/tools/gui/editorattributes-269285>`_. of the package, add the package to your assets, then click the **Open in Unity** button, 
-make sure you have your Unity project open.
+First go to the `store page <https://assetstore.unity.com/packages/tools/gui/editorattributes-269285>`_. of the package, add the package to your assets, then click the **Open in Unity** button.
+Make sure you have your Unity project open.
 
 .. image:: ../Media/Instalation04.png
 
-The Unity package manager should open now displaying the asset, simply click the download button.
+The Unity package manager should open now displaying the asset, simply click the import button.
 
 .. image:: ../Media/Instalation05.png
 

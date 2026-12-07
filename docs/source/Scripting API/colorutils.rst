@@ -33,19 +33,18 @@ Declaration::
 	- ``IColorAttribute`` color: The color attribute
 	- ``HelpBox`` errorBox: The error box to display any errors to
 
-ApplyColor(VisualElement, Color, int)
+ApplyColor(VisualElement, Color)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Applies a color to a visual element.
 
 Declaration::
 
-	public static void ApplyColor(VisualElement visualElement, Color color, int delay = 50)
+	public static void ApplyColor(VisualElement visualElement, Color color)
 	
 **Parameters:**
 	- ``VisualElement`` visualElement: The visual element to color
 	- ``Color`` color: The color to apply
-	- `optional`, ``int`` delay: How many milliseconds to delay before applying the color
 
 GetColorFromProperty(SerializedProperty)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^

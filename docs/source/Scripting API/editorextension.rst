@@ -34,8 +34,8 @@ Declaration::
 
 	public static readonly Color DEFAULT_GLOBAL_COLOR;
 
-GLOBAL_COLOR
-^^^^^^^^^^^^
+GlobalColor
+^^^^^^^^^^^
 
 The current global color.
 
@@ -43,7 +43,7 @@ The current global color.
 
 Declaration::
 
-	public static Color GLOBAL_COLOR;
+	public static Color GlobalColor;
 
 Methods
 -------

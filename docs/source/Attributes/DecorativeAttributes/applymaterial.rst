@@ -1,9 +1,6 @@
 ApplyMaterial Attribute
 =======================
 
-.. note::
-	This attribute is only available in *Unity 6.3 and above*.
-
 Attribute to apply a custom UI Toolkit material on a property
 
 **Parameters:**

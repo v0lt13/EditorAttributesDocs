@@ -12,12 +12,16 @@ Common Issues
 
 - This warning message appears when you try to use EditorAttributes in an ImGUI based custom editor, EditorAttributes only works with UI Toolkit based editors. To fix this follow the instructions in the message, also check if the issue comes from another package you have installed that overrides the base editor using ImGUI.
 
+3. The :doc:`../Attributes/DecorativeAttributes/guicolor` and :doc:`../Attributes/DecorativeAttributes/colorfield` attributes are not working.
+
+- These attributes use an UI Tooklit shader to tint elements in the inspector, this shader only supports the Universal Render Pipeline.
+
 Frequently Asked Questions
 --------------------------
 
 Q: With what Unity version is the package compatible with?
 
-A: The package is compatible with Unity 6.0 and above. Package versions eariler then 3.0.0 are also compatible with Unity 2022.
+A: The package is only compatible with Unity 6.3 and above.
 
 Q: Does this package serialize Dictionaries, HashSets, 2D Arrays, etc.?
 

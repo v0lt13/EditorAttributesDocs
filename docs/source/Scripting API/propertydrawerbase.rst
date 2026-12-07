@@ -16,20 +16,6 @@ Syntax::
 
 	public class PropertyDrawerBase : PropertyDrawer
 
-Properties
-----------
-
-CanApplyGlobalColor
-^^^^^^^^^^^^^^^^^^^
-
-Checks if the global color can be applied on an element.
-
-**Type:** ``bool``
-
-Declaration::
-
-	protected bool CanApplyGlobalColor { get; }
-
 Methods
 -------
 
