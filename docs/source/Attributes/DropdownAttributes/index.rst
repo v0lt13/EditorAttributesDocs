@@ -14,4 +14,5 @@ Dropdown Attributes
     sortinglayerdropdown
     layerdropdown
     animatorparamdropdown
+    animatorstatedropdown
     propertydropdown
