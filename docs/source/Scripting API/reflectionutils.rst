@@ -249,3 +249,17 @@ Declaration::
 	- `params`, ``object[]`` methodParameters: Optional parameter data to pass through if the member is a method
 
 **Returns:** ``object``: The value of the member
+
+GetSerializableFields(Type)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Gets all visible serializable instance fields of a type, including inherited fields.
+
+Declaration::
+
+	public static IEnumerable<FieldInfo> GetSerializableFields(Type type)
+	
+**Parameters:**
+	- ``Type`` type: The type to retrieve the fields from
+
+**Returns:** ``IEnumerable<FieldInfo>``: The serializable fields of the specified type

@@ -1,7 +1,7 @@
 AnimatorParamDropdown Attribute
 ===============================
 
-Attribute to display a dropdown of animator parameters
+Attribute to display a dropdown of animator parameters.
 
 **Parameters:**
 	- `optional`, ``string`` animatorFieldName: The ``Animator`` or ``RuntimeAnimatorController`` from which to get the parameters

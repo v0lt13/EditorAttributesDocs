@@ -1,7 +1,7 @@
 PropertyDrawerBase
 ==================
 
-The base class all property drawers from the package derive from. It contains some extra utility functions.
+The base class all property drawers from the package derive from.
 
 **Inheritance:**
 	- *object* -> *GUIDrawer* -> *PropertyDrawer* -> *PropertyDrawerBase*
@@ -90,10 +90,11 @@ Creates a properly binded property field from a serialized property.
 
 Declaration::
 
-	public static PropertyField CreatePropertyField(SerializedProperty property)
+	public static PropertyField CreatePropertyField(SerializedProperty property, string label = "")
 	
 **Parameters:**
 	- ``SerializedProperty`` property: The serialized property
+	- `optional`, ``string`` label: Custom label override
 	
 **Returns:** ``PropertyField``: The binded property field
 
@@ -404,7 +405,7 @@ Declaration::
 GetFieldLabel(VisualElement)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Gets the label of the appropriate field
+Gets the label of the appropriate field.
 
 Declaration::
 
@@ -443,34 +444,16 @@ Declaration::
 	- ``object`` value: The value to set
 	- `optional`, ``bool`` notify: Whether to call the value change callback when setting the value
 
-BindFieldToMember<T>(VisualElement, MemberInfo, object)
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BindFieldToMember(VisualElement, MemberInfo, object)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Bind a field to the target member value.
 
 Declaration::
 
-	public static void BindFieldToMember<T>(VisualElement field, MemberInfo memberInfo, object targetObject)
-
-**Type Parameters:**
-	- ``T``: The type of the field
+	public static void BindFieldToMember(VisualElement field, MemberInfo memberInfo, object targetObject)
 
 **Parameters:**
-	- ``VisualElement`` fieldName: The field visual element
-	- ``MemberInfo`` memberInfo: The member to bind
-	- ``object`` targetObject: The target object of the member
-	
-BindFieldToMember(Type, VisualElement, MemberInfo, object)
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Bind a field to the target member value.
-
-Declaration::
-
-	public static void BindFieldToMember(Type fieldType, VisualElement field, MemberInfo memberInfo, object targetObject)
-
-**Parameters:**
-	- ``Type`` fieldType: The type of the field
 	- ``VisualElement`` fieldName: The field visual element
 	- ``MemberInfo`` memberInfo: The member to bind
 	- ``object`` targetObject: The target object of the member

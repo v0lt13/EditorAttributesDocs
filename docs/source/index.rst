@@ -45,11 +45,11 @@ Contents:
     Scripting API/editorvalidation
     Scripting API/propertydrawerbase
     Scripting API/collectiondisplaydrawer
+    Scripting API/animatordropdowndrawer
     Scripting API/groupdrawer
     Scripting API/reflectionutils
     Scripting API/colorutils
     Scripting API/vectorutils
-    Scripting API/unitytypeconverter
     Scripting API/void
     Scripting API/simpletransform
     Scripting API/validationcheck

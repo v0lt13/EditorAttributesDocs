@@ -1,7 +1,7 @@
 ToggleGroup Attribute
 =====================
 
-Attribute to display the specified fields in a toggleble group
+Attribute to display the specified fields in a toggleble group.
 
 **Parameters:**
 	- ``string`` groupName: The name of the group

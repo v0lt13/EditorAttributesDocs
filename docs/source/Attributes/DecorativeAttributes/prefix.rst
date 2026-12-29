@@ -1,7 +1,7 @@
 Prefix Attribute
 ================
 
-Attribute to add a prefix on a field
+Attribute to add a prefix on a field.
 
 **Parameters:**
 	- ``string`` prefix: The prefix to add

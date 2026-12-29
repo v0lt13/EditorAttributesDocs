@@ -1,7 +1,7 @@
 AnimatorStateDropdown Attribute
 ===============================
 
-Attribute to display a dropdown of animator state paths
+Attribute to display a dropdown of animator state paths.
 
 **Parameters:**
 	- `optional`, ``string`` animatorFieldName: The ``Animator`` or ``RuntimeAnimatorController`` from which to get the states
@@ -16,8 +16,6 @@ If the attribute is attached to a ``string`` it will get the state path, if is a
 		[SerializeField] private Animator animator;
 
 		[SerializeField, AnimatorStateDropdown(nameof(animator))] private string animatorState;
-
-		private void Start() => animator.Play(animatorState);
 	}
 
 .. image:: ../../Media/AnimatorStateDropdown01.gif

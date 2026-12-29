@@ -63,7 +63,7 @@ Declaration::
 GetColorFromAttribute(IColorAttribute, HelpBox)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Gets the color value from a color attribute
+Gets the color value from a color attribute.
 
 Declaration::
 
@@ -78,7 +78,7 @@ Declaration::
 GetColorFromAttribute(IColorAttribute, float, HelpBox)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Gets the color value from a color attribute with custom alpha
+Gets the color value from a color attribute with custom alpha.
 
 Declaration::
 
@@ -94,7 +94,7 @@ Declaration::
 ColorAttributeToColor(IColorAttribute)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Converts the color attribute values from the color attribute to a color
+Converts the color attribute values from the color attribute to a color.
 
 Declaration::
 
@@ -108,7 +108,7 @@ Declaration::
 ColorAttributeToColor(IColorAttribute, float)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Converts the color attribute values from the color attribute to a color
+Converts the color attribute values from the color attribute to a color.
 
 Declaration::
 
@@ -123,7 +123,7 @@ Declaration::
 GUIColorToColor(GUIColor)
 ^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Converts the GUIColor value to a color
+Converts the GUIColor value to a color.
 
 Declaration::
 
@@ -137,7 +137,7 @@ Declaration::
 GUIColorToColor(GUIColor, float)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Converts the GUIColor value to a color
+Converts the GUIColor value to a color.
 
 Declaration::
 

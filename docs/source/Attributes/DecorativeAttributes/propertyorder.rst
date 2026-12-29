@@ -1,7 +1,7 @@
 PropertyOrder Attribute
 =======================
 
-Attribute to change the drawing order of a field
+Attribute to change the drawing order of a field.
 
 **Parameters:**
 	- ``int`` order: The number to other the field by

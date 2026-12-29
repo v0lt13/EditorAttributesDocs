@@ -1,7 +1,9 @@
 HideInPlayMode Attribute
 ========================
 
-Attribute to hide a field when entering play mode::
+Attribute to hide a field when entering play mode.
+
+Example::
 	
 	using UnityEngine;
 	using EditorAttributes;

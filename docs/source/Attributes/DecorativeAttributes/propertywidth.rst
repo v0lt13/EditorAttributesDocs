@@ -1,7 +1,7 @@
 PropertyWidth Attribute
 =======================
 
-Attribute to adjust the width of a property
+Attribute to adjust the width of a property.
 
 **Parameters:**
 	- ``float`` widthOffset: By how much to offset the width of the property in pixels

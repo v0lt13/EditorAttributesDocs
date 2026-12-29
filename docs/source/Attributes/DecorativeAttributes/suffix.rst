@@ -1,7 +1,7 @@
 Suffix Attribute
 ================
 
-Attribute to add a suffix on a field
+Attribute to add a suffix on a field.
 
 **Parameters:**
 	- ``string`` suffix: The suffix to add

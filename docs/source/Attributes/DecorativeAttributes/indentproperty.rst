@@ -1,7 +1,7 @@
 IndentProperty Attribute
 ========================
 
-Attrtibute to indent a property in the inspector
+Attrtibute to indent a property in the inspector.
 
 **Parameters:**
 	- `optional`, ``float`` indentLevel: The amount to indent by in pixels

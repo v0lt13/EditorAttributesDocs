@@ -13,7 +13,6 @@ Attribute to add a button in the inspector.
 	- `optional`, ``long`` repetitionInterval: The interval in milliseconds the logic will repeat
 	- `optional`, ``string`` buttonLabel: The label displayed on the button
 	- `optional`, ``float`` buttonHeight: The height of the button in pixels
-	- `optional`, ``bool`` serializeParameters: Have the button parameters persist between selections
 	- `optional`, ``bool`` makeDirty: Whether to mark the object as dirty after invoking the function
 
 Example::
@@ -44,13 +43,6 @@ If your function has parameters they will be displayed under the button as a fol
 	}
 
 .. image:: ../../Media/Button02.png
-
-.. note::
-	Collections, UnityEvents, GameObject, serialized objects and ``out`` or ``ref`` parameters are not supported
-
-Due to how buttons are drawn, parameters are serialized trough a custom system into JSON files, those JSON files are saved in ``YourProjectRoot\ProjectSettings\EditorAttributes``, to not 
-have the parameters save you can set the `serializeParameters` parameter to ``false``, this is reccomended to avoid unneccesary clutter when you have tons of objects in your scene that do not need
-the parameters to be saved. You can also delete all serialized parameters from the :doc:`../../GettingStarted/editorattributessettings`.
 
 You can make a button to keep executing on hold by marking it as repetable::
 

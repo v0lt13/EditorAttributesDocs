@@ -1,7 +1,7 @@
 ColorField Attribute
 ====================
 
-Attribute to color a field in the inspector
+Attribute to color a field in the inspector.
 
 **Parameters:**
 	- ``float`` red: Red amount

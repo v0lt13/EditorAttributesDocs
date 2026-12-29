@@ -2,7 +2,7 @@ EditorExtension
 ===============
 
 The class that expands the base editor functionality, redrawing the editor with UIElements and makes attributes like 
-:doc:`../Attributes/ButtonAttributes/button`, :doc:`../Attributes/DecorativeAttributes/guicolor` and :doc:`../Attributes/MiscellaneousAttributes/hideproperty` work.
+:doc:`../Attributes/ButtonAttributes/button`, :doc:`../Attributes/DecorativeAttributes/guicolor` and :doc:`../Attributes/MiscellaneousAttributes/showininspector` work.
 
 It is reccomended to derive any custom editor classes from this so the previously mentioned attributes work.
 

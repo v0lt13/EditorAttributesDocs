@@ -1,7 +1,9 @@
 DisableInEditMode Attribute
 ===========================
 
-Attribute to disable a field when outside of play mode::
+Attribute to disable a field when outside of play mode.
+
+Example::
 
 	using UnityEngine;
 	using EditorAttributes;

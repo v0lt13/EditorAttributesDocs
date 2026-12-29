@@ -1,7 +1,7 @@
 AssetPreview Attribute
 ======================
 
-Attribute to preview an asset in the inspector
+Attribute to preview an asset in the inspector.
 
 **Parameters:**
 	- `optional`, ``float`` previewWidth: The width of the preview in pixels

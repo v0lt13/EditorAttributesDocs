@@ -1,9 +1,6 @@
 CollectionRange Attribute
 =========================
 
-.. note::
-	This attribute is only available in *Unity 6 and above*.
-
 Attribute to limit the size of a collection between a range.
 	
 Example::

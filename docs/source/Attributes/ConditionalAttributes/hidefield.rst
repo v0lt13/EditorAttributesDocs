@@ -43,3 +43,5 @@ You can also use enums as a condition like this::
 The field will be hidden when the ``enum`` is set to `State02`.
 
 .. image:: ../../Media/HideField02.gif
+
+You can also pass Unity objects as a condition which will evaluate to ``true`` if the object is not null and ``false`` if it is.

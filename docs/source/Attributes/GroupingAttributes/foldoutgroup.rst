@@ -1,7 +1,7 @@
 FoldoutGroup Attribute
 ======================
 
-Attribute to display the specified fields in a foldout
+Attribute to display the specified fields in a foldout.
 
 **Parameters:**
 	- ``string`` groupName: The name of the group

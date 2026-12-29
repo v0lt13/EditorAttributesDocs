@@ -1,7 +1,7 @@
 Image Attribute
 ===============
 
-Attribute to draw an image in the inspector
+Attribute to draw an image in the inspector.
 
 **Parameters:**
 	- ``string`` imagePath: The path of the image asset

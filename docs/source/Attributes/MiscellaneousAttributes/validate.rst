@@ -1,7 +1,7 @@
 Validate Attribute
 ==================
 
-Attribute to create custom validation
+Attribute to create custom validation.
 
 **Parameters:**
 	- ``string`` validationMessage: The message to display in the console when validation fails
@@ -17,14 +17,14 @@ Example::
 	
 	public class AttributesExample : MonoBehaviour
 	{
-		[Validate("The value must be positive", nameof(CheckNegative), buildKiller: true)] 
+		[Validate("The value must be positive", nameof(CheckPositive), buildKiller: true)] 
 		[SerializeField] private int intField;
 		
 		[Validate("The string can't be empty", nameof(CheckEmpty), MessageMode.Warning)] 
 		[SerializeField] private string stringField;
 
-		private bool CheckNegative => intField < 0;
-		private bool CheckEmpty() => stringField == string.Empty;
+		private bool CheckPositive => intField >= 0;
+		private bool CheckEmpty() => stringField != string.Empty;
 	}
 
 .. image:: ../../Media/Validate01.png
@@ -37,10 +37,10 @@ Now if you add a ``int`` parameter to a validation function it will give you acc
 	
 	public class AttributesExample : MonoBehaviour
 	{
-    	[Validate("The value must be positive", nameof(CheckNegative), applyToCollection: false)]
+    	[Validate("The value must be positive", nameof(CheckPositive), applyToCollection: false)]
     	[SerializeField] private int[] intArray;
 
-    	private bool CheckNegative(int index) => intArray[index] < 0;
+    	private bool CheckPositive(int index) => intArray[index] >= 0;
 	}
 
 

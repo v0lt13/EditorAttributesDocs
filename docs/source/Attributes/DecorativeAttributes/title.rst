@@ -1,7 +1,7 @@
 Title Attribute
 ===============
 
-Attribute to draw a fully customizable header
+Attribute to draw a fully customizable header.
 
 **Parameters:**
 	- ``string`` title: The text of the title

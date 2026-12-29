@@ -77,3 +77,5 @@ You can dynamically change the message by setting the `stringInputMode` paramete
 .. image:: ../../Media/MessageBox03.gif
 
 MessageBoxes have rich text support.
+
+You can also pass Unity objects as a condition which will evaluate to ``true`` if the object is not null and ``false`` if it is.

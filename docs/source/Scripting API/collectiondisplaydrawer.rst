@@ -28,7 +28,7 @@ A predefined list representing a null collection.
 
 Declaration::
 
-	protected readonly List<string> nullList = new() { "NULL" };
+	protected readonly List<string> nullList;
 
 Methods
 -------

@@ -1,7 +1,7 @@
 Line Attribute
 ==============
 
-Attribute to draw a line in the inspector
+Attribute to draw a line in the inspector.
 
 **Parameters:**
 	- ``float`` red: Red amount

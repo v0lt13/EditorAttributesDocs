@@ -1,7 +1,9 @@
 DisableInPlayMode Attribute
 ===========================
 
-Attribute to disable a field when entering play mode::
+Attribute to disable a field when entering play mode.
+
+Example::
 
 	using UnityEngine;
 	using EditorAttributes;

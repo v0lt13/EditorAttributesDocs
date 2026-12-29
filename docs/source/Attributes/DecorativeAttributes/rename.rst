@@ -1,7 +1,7 @@
 Rename Attribute
 ================
 
-Attribute to rename a field in the inspector
+Attribute to rename a field in the inspector.
 
 **Parameters:**
 	- ``string`` name: The new name of the field

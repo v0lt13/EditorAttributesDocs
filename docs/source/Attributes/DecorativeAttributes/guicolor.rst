@@ -1,7 +1,7 @@
 GUIColor Attribute
 ==================
 
-Attribute to color the GUI
+Attribute to color the GUI.
 
 **Parameters:**
 	- ``float`` red: Red amount

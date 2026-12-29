@@ -1,7 +1,7 @@
 HideLabel Attribute
 ===================
 
-Attribute to hide the label of a field in the inspector
+Attribute to hide the label of a field in the inspector.
 
 Example::
 

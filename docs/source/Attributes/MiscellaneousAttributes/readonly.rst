@@ -1,7 +1,7 @@
 ReadOnly Attribute
 ==================
 
-Attribute to make a field readonly in the inspector
+Attribute to make a field readonly in the inspector.
 
 Example::
 

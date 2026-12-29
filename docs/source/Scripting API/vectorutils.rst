@@ -1,7 +1,7 @@
 VectorUtils
 ===========
 
-An utility class containing usefull functions related to vectors
+An utility class containing usefull functions related to vectors.
 
 **Inheritance:**
 	- *object* -> *VectorUtils*

@@ -17,6 +17,14 @@ Disable Build Validation
 
 Disables automatic validation when building the project.
 
+Use Legacy Boolean Validation
+-----------------------------
+
+Use the legacy validation behavior where boolean conditions returning true indicate a validation failure.
+
+.. warning::
+	If you upgrade from a previous version you should disable this setting and migrate all your project validations to be inverted. This option will be removed in the future and the new validation evaluation will be the default for all projects.
+
 Asset Preview Load Time
 -----------------------
 
@@ -33,8 +41,3 @@ Define custom units for use with :doc:`../Attributes/NumericalAttributes/unitfie
 	- ``string`` categoryName: Define a custom category for this unit. Only relevant when the `category` field is set to `Custom`
 	- ``string`` unitLabel: The label used for displaying the unit in the inspector
 	- ``double`` baseFactor: How many base units equal one of this unit. Must be 1 for the base unit
-
-Delete Buttons Parameter Data
------------------------------
-
-Deletes all buttons parameter data stored in `ProjectSettings/EditorAttributes` folder.

@@ -1,7 +1,7 @@
 ApplyMaterial Attribute
 =======================
 
-Attribute to apply a custom UI Toolkit material on a property
+Attribute to apply a custom UI Toolkit material on a property.
 
 **Parameters:**
 	- ``string`` materialMemberName: The name of the member that returns the UI Toolkit material
